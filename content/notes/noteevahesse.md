@@ -4,7 +4,7 @@ date: 2026-09-26
 hidemeta: false
 draft: false
 categories:
-  - "theory and critique"
+  - "process & experiments"
 
 ---
 
