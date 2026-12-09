@@ -1,7 +1,7 @@
 ---
 title: "【Practice & Experiments】見つからないときは"
-# date: 2026-05-26
-hidemeta: false
+date: 2026-05-26
+hidemeta: true
 categories:
   - "theory and critique"
 ---

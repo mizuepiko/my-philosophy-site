@@ -1,7 +1,7 @@
 ---
 title: "【Practice & Experiments】"
-# date: 2026-05-26
-hidemeta: false
+date: 2026-05-26
+hidemeta: true
 draft: true
 categories:
   - "theory and critique"

@@ -1,7 +1,7 @@
 ---
 title: "【Practice & Experiments】窓とカーテン"
-# date: 2026-05-24
-hidemeta: false
+date: 2026-05-24
+hidemeta: true
 categories:
   - "theory and critique"
 ---

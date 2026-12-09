@@ -9,6 +9,18 @@
     <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/notes/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>はじめに</title>
+      <link>http://localhost:1313/notes/first-note/</link>
+      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/notes/first-note/</guid>
+      <description>&lt;div style=&#34;display: flex; flex-direction: column; align-items: center; width: 100%;&#34;&gt;
+&lt;img src=&#34;http://localhost:1313/threadwood.png&#34; alt=&#34;作品の写真&#34; style=&#34;width: 50%; max-width: 500px; display: block; margin-bottom: 60px;&#34;&gt;
+&lt;/div&gt;
+&lt;h3 id=&#34;fragments-of-thought&#34;&gt;Fragments of Thought  　　&lt;/h3&gt;
+&lt;p&gt;日々考えているテキスタイルをめぐる考えや、制作プロセスなどを書き留めていきます。３つのカテゴリー、 Theory and Critique (理論・批評)
+、 Material and Texture （物質と質感）、 Process &amp;amp; Experiments （プロセスと実験）にわけて、布や糸、素材が持つユーモアや人間のような不完全さ、機能や構造、歴史など幅広く派生的に思考を巡らせます。思考を重ね合わせ、美学を造形作品につなげることを目指しています。 制作を通して人間とは何かを見つめていきたい。&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>【Practice &amp; Experiments】日常の抽象</title>
       <link>http://localhost:1313/notes/helen-frankenthaler/</link>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
@@ -75,23 +87,9 @@
 &lt;p&gt;私とテキスタイルとの出会いは、テキスタイルアートで有名な佐久間先生を通してだった。少しだけ先生に学び大好きになったのだ。工業生産の布しか知らなかったので、布を自分で作れるということにワクワクした。そして子供の頃から大の手芸好きだったので、留学した時にイギリスのテキスタイルコースではニットや刺繍の専攻もあると知って、手芸好きでも学位が取れるのがすごいなと嬉しくなった。&lt;/p&gt;</description>
     </item>
     <item>
-      <title>【Practice &amp; Experiments】窓とカーテン</title>
-      <link>http://localhost:1313/notes/note-window/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/notes/note-window/</guid>
-      <description>&lt;div style=&#34;display: flex; flex-direction: column; align-items: center; width: 100%; margin-top: 50px; margin-bottom: 50px;&#34;&gt;
-  &lt;img src=&#34;http://localhost:1313/book1.png&#34; style=&#34;width: 50%; height: auto;&#34;&gt;
-&lt;/div&gt;
-&lt;h3 id=&#34;カーテンと窓についての本&#34;&gt;カーテンと窓についての本&lt;/h3&gt;
-&lt;p&gt;「カーテン百景」はなかり市で購入したnumariさんの写真集。青森県のカーテンのある風景がおさめられている。ちょっとぶきっちょで、こっけいだったりするけど、生活の匂いみたいなのが布にしみこんでいる感じがなんとも愛おしい。&lt;/p&gt;
-&lt;p&gt;この本を眺めながら、人と布の関係を考える。カーテン - - - 空間の布。生活に関わる布製品としてカーテンは服や布団よりは遠い、でも、いつもさりげなく存在して心理的な親密さは保ったれているはずだ。内側と外側、見る視点が変われば内的距離も変わり価値も変化する。境界と空間の錯覚、イリュージョン。&lt;/p&gt;
-&lt;p&gt;「窓から建築を考える」窓についてのエッセイ。私のような窓についての妄想ではなく、専門的な視点で、なるほど、と新しい知識で満ちている。&lt;/p&gt;
-&lt;p&gt;窓から離れるが、加藤周一の日本の庭、もう一度読みたいな。&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>【Practice &amp; Experiments】見つからないときは</title>
       <link>http://localhost:1313/notes/note-sculpture2/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 26 May 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/notes/note-sculpture2/</guid>
       <description>&lt;div style=&#34;display: flex; flex-direction: column; align-items: center; width: 100%; margin-top: 50px; margin-bottom: 50px;&#34;&gt;
   &lt;img src=&#34;http://localhost:1313/book2.png&#34; style=&#34;width: 50%; height: auto;&#34;&gt;
@@ -102,16 +100,18 @@
 手で何かを作ったり描いたりすることは楽しいけど、本質は素朴で個人的な活動ではないのかなと思ったりする。&lt;/p&gt;</description>
     </item>
     <item>
-      <title>はじめに</title>
-      <link>http://localhost:1313/notes/first-note/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/notes/first-note/</guid>
-      <description>&lt;div style=&#34;display: flex; flex-direction: column; align-items: center; width: 100%;&#34;&gt;
-&lt;img src=&#34;http://localhost:1313/threadwood.png&#34; alt=&#34;作品の写真&#34; style=&#34;width: 50%; max-width: 500px; display: block; margin-bottom: 60px;&#34;&gt;
+      <title>【Practice &amp; Experiments】窓とカーテン</title>
+      <link>http://localhost:1313/notes/note-window/</link>
+      <pubDate>Sun, 24 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/notes/note-window/</guid>
+      <description>&lt;div style=&#34;display: flex; flex-direction: column; align-items: center; width: 100%; margin-top: 50px; margin-bottom: 50px;&#34;&gt;
+  &lt;img src=&#34;http://localhost:1313/book1.png&#34; style=&#34;width: 50%; height: auto;&#34;&gt;
 &lt;/div&gt;
-&lt;h3 id=&#34;fragments-of-thought&#34;&gt;Fragments of Thought  　　&lt;/h3&gt;
-&lt;p&gt;日々考えているテキスタイルをめぐる考えや、制作プロセスなどを書き留めていきます。３つのカテゴリー、 Theory and Critique (理論・批評)
-、 Material and Texture （物質と質感）、 Process &amp;amp; Experiments （プロセスと実験）にわけて、布や糸、素材が持つユーモアや人間のような不完全さ、機能や構造、歴史など幅広く派生的に思考を巡らせます。思考を重ね合わせ、美学を造形作品につなげることを目指しています。 制作を通して人間とは何かを見つめていきたい。&lt;/p&gt;</description>
+&lt;h3 id=&#34;カーテンと窓についての本&#34;&gt;カーテンと窓についての本&lt;/h3&gt;
+&lt;p&gt;「カーテン百景」はなかり市で購入したnumariさんの写真集。青森県のカーテンのある風景がおさめられている。ちょっとぶきっちょで、こっけいだったりするけど、生活の匂いみたいなのが布にしみこんでいる感じがなんとも愛おしい。&lt;/p&gt;
+&lt;p&gt;この本を眺めながら、人と布の関係を考える。カーテン - - - 空間の布。生活に関わる布製品としてカーテンは服や布団よりは遠い、でも、いつもさりげなく存在して心理的な親密さは保ったれているはずだ。内側と外側、見る視点が変われば内的距離も変わり価値も変化する。境界と空間の錯覚、イリュージョン。&lt;/p&gt;
+&lt;p&gt;「窓から建築を考える」窓についてのエッセイ。私のような窓についての妄想ではなく、専門的な視点で、なるほど、と新しい知識で満ちている。&lt;/p&gt;
+&lt;p&gt;窓から離れるが、加藤周一の日本の庭、もう一度読みたいな。&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

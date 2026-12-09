@@ -1,7 +1,7 @@
 ---
 title: "【Theory】経験と身近な感覚の抽象"
-# date: 2026-06-01
-hidemeta: false
+date: 2026-06-01
+hidemeta: true
 draft: true
 categories:
   - "theory and critique"

@@ -1,8 +1,8 @@
 ---
 title: "はじめに"
-# date: 2026-05-23
+date: 2026-05-20
 weight: 1
-hidemeta: false
+hidemeta: true
 categories:
   - "Introduction"
  
