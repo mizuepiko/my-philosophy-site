@@ -6,19 +6,20 @@
     <description>Recent content in Notes on Mizue Osanai</description>
     <generator>Hugo</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/notes/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>はじめに</title>
-      <link>http://localhost:1313/notes/first-note/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/notes/first-note/</guid>
-      <description>&lt;div style=&#34;display: flex; flex-direction: column; align-items: center; width: 100%;&#34;&gt;
-&lt;img src=&#34;http://localhost:1313/threadwood.png&#34; alt=&#34;作品の写真&#34; style=&#34;width: 50%; max-width: 500px; display: block; margin-bottom: 60px;&#34;&gt;
+      <title>【Practice &amp; Experiments】日常の抽象</title>
+      <link>http://localhost:1313/notes/helen-frankenthaler/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/notes/helen-frankenthaler/</guid>
+      <description>&lt;div style=&#34;display: flex; flex-direction: column; align-items: center; width: 100%; margin-top: 50px; margin-bottom: 50px;&#34;&gt;
+  &lt;img src=&#34;http://localhost:1313/images/brush-dye.png&#34; style=&#34;auto; height: auto;&#34;&gt;
 &lt;/div&gt;
-&lt;h3 id=&#34;fragments-of-thought&#34;&gt;Fragments of Thought  　　&lt;/h3&gt;
-&lt;p&gt;日々考えているテキスタイルをめぐる考えや、制作プロセスなどを書き留めていきます。３つのカテゴリー、 Theory and Critique (理論・批評)
-、 Material and Texture （物質と質感）、 Process &amp;amp; Experiments （プロセスと実験）にわけて、布や糸、素材が持つユーモアや人間のような不完全さ、機能や構造、歴史など幅広く派生的に思考を巡らせます。思考を重ね合わせ、美学を造形作品につなげることを目指しています。 制作を通して人間とは何かを見つめていきたい。&lt;/p&gt;</description>
+&lt;h3 id=&#34;模様としてのsoak-stain&#34;&gt;模様としてのSoak-Stain&lt;/h3&gt;
+&lt;p&gt;普段使えるものを作りはじめて、刷毛で布を染めることが多くなった。張木に布を張って、滲みどめをしてから、染料で滲みを生かして模様を描いていく。風景や自然を想像しながら、絵画よりは模様として。&lt;/p&gt;
+&lt;p&gt;枚数を染めているうちに、Helen Frankenthaler（1928-2011）を思い出して、調べてみたいなと思った。今行っている実践と、どこか似ている気がした。抽象表現主義やカラーフィールドには興味があってちょこちょこ調べていたが、彼女はなんとなく縁遠い感じの作家だった。以前、ロスコの作品を見て感じたことだが、カラーフィールドの呼ばれる作品は、見るというより体感するような感覚が印象的だった。この時代の絵画は多くの点で現代美術への橋渡しになっていったのだろうと感じる。&lt;/p&gt;
+&lt;p&gt;彼女の作品はジメジメしてなくて、軽さと大胆さがいいなと思う。そこも当時は批判的にみられる点だったのかもしれないが、現代の感覚で見ると絵画の面白さを感じられていいなと思う。刷毛染めと技法が近いからか学ぶことも多い。フランケンサーラーの取り組みは、滲みが特徴的な染めに実験精神と自由さを後押ししてくれる。染めることで過去の美術を学ぶ機会ができていい。重さのない、日常のための抽象表現。記憶の中の風景や自然を抽象化して模様にするプロジェクト。&lt;/p&gt;</description>
     </item>
     <item>
       <title>【Practice &amp; Experiments】Thinking and making</title>
@@ -74,19 +75,6 @@
 &lt;p&gt;私とテキスタイルとの出会いは、テキスタイルアートで有名な佐久間先生を通してだった。少しだけ先生に学び大好きになったのだ。工業生産の布しか知らなかったので、布を自分で作れるということにワクワクした。そして子供の頃から大の手芸好きだったので、留学した時にイギリスのテキスタイルコースではニットや刺繍の専攻もあると知って、手芸好きでも学位が取れるのがすごいなと嬉しくなった。&lt;/p&gt;</description>
     </item>
     <item>
-      <title>【Practice &amp; Experiments】日常の抽象</title>
-      <link>http://localhost:1313/notes/helen-frankenthaler/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/notes/helen-frankenthaler/</guid>
-      <description>&lt;div style=&#34;display: flex; flex-direction: column; align-items: center; width: 100%; margin-top: 50px; margin-bottom: 50px;&#34;&gt;
-  &lt;img src=&#34;http://localhost:1313/images/brush-dye.png&#34; style=&#34;auto; height: auto;&#34;&gt;
-&lt;/div&gt;
-&lt;h3 id=&#34;模様としてのsoak-stain&#34;&gt;模様としてのSoak-Stain&lt;/h3&gt;
-&lt;p&gt;普段使えるものを作りはじめて、刷毛で布を染めることが多くなった。張木に布を張って、滲みどめをしてから、染料で滲みを生かして模様を描いていく。風景や自然を想像しながら、絵画よりは模様として。&lt;/p&gt;
-&lt;p&gt;枚数を染めているうちに、Helen Frankenthaler（1928-2011）を思い出して、調べてみたいなと思った。今行っている実践と、どこか似ている気がした。抽象表現主義やカラーフィールドには興味があってちょこちょこ調べていたが、彼女はなんとなく縁遠い感じの作家だった。以前、ロスコの作品を見て感じたことだが、カラーフィールドの呼ばれる作品は、見るというより体感するような感覚が印象的だった。この時代の絵画は多くの点で現代美術への橋渡しになっていったのだろうと感じる。&lt;/p&gt;
-&lt;p&gt;彼女の作品はジメジメしてなくて、軽さと大胆さがいいなと思う。そこも当時は批判的にみられる点だったのかもしれないが、現代の感覚で見ると絵画の面白さを感じられていいなと思う。刷毛染めと技法が近いからか学ぶことも多い。フランケンサーラーの取り組みは、滲みが特徴的な染めに実験精神と自由さを後押ししてくれる。染めることで過去の美術を学ぶ機会ができていい。重さのない、日常のための抽象表現。記憶の中の風景や自然を抽象化して模様にするプロジェクト。&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>【Practice &amp; Experiments】窓とカーテン</title>
       <link>http://localhost:1313/notes/note-window/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -112,6 +100,18 @@
 &lt;p&gt;ものを作ることに意味を見出せない時は、好きな作家の画集を眺める。Carol Boveの作品集は、一人の作家がどのように造形と向き合ってきたかを知れる貴重な一冊だ。さまざまな過程を経てコラージュ彫刻に至り、これからも発展していく。制作に意味がないように思えることもあるけど、考え作ること、技術、素材との関わりなど、まだまだできることがたくさんあるし、ささやかで誠実に造形と向き合い、ちょっとずつ進むだけでいいのではないかと思える。まだまだ読み始めなので、ちょっとずつ進めよう。&lt;/p&gt;
 &lt;p&gt;空や雲、海や草木などの自然が一番美しいな思うし、ほっとする。今日も空を飛ぶ渡り鳥を見て心が静まる。アート作品も含めた人工物は、やはり自然には及ばないなと思う。最近は美術館に行って作品を見ても、捨てる時の分別はどうするんだろうと考えてしまう。
 手で何かを作ったり描いたりすることは楽しいけど、本質は素朴で個人的な活動ではないのかなと思ったりする。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>はじめに</title>
+      <link>http://localhost:1313/notes/first-note/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/notes/first-note/</guid>
+      <description>&lt;div style=&#34;display: flex; flex-direction: column; align-items: center; width: 100%;&#34;&gt;
+&lt;img src=&#34;http://localhost:1313/threadwood.png&#34; alt=&#34;作品の写真&#34; style=&#34;width: 50%; max-width: 500px; display: block; margin-bottom: 60px;&#34;&gt;
+&lt;/div&gt;
+&lt;h3 id=&#34;fragments-of-thought&#34;&gt;Fragments of Thought  　　&lt;/h3&gt;
+&lt;p&gt;日々考えているテキスタイルをめぐる考えや、制作プロセスなどを書き留めていきます。３つのカテゴリー、 Theory and Critique (理論・批評)
+、 Material and Texture （物質と質感）、 Process &amp;amp; Experiments （プロセスと実験）にわけて、布や糸、素材が持つユーモアや人間のような不完全さ、機能や構造、歴史など幅広く派生的に思考を巡らせます。思考を重ね合わせ、美学を造形作品につなげることを目指しています。 制作を通して人間とは何かを見つめていきたい。&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

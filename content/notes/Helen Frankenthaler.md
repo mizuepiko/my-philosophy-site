@@ -1,6 +1,6 @@
 ---
 title: "【Practice & Experiments】日常の抽象"
-# date: 2026-12-6
+date: 2026-12-06
 hidemeta: false
 categories:
   - "process & experiments"

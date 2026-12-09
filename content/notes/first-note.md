@@ -1,12 +1,13 @@
 ---
 title: "はじめに"
 # date: 2026-05-23
+weight: 1
 hidemeta: false
 categories:
   - "Introduction"
-  
-weight: 1
+ 
 ---
+
 <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
 <img src="/threadwood.png" alt="作品の写真" style="width: 50%; max-width: 500px; display: block; margin-bottom: 60px;">
 </div>
