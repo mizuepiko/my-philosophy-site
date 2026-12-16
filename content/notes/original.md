@@ -8,7 +8,7 @@ categories:
 ---
 
 <div style="display: flex; flex-direction: column; align-items: center; width: 100%; margin-top: 50px; margin-bottom: 50px;">
-  <img src="/book2.png" style="width: 50%; height: auto;">
+  <img src="/images/ice.png" style="width: 50%; height: auto;">
 </div>
 
 
